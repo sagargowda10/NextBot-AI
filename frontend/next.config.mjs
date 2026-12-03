@@ -1,6 +1,5 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: "standalone",
   reactStrictMode: true,
   poweredByHeader: false,
   // Same-origin API proxy: the browser calls /api/... on the frontend's own address, and Next.js forwards it to the
